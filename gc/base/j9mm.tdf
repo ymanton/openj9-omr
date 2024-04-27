@@ -529,8 +529,8 @@ TraceEvent=Trc_MM_CollectionSetDelegate_selectRegionsForBudgetOld Obsolete Overh
 TraceEvent=Trc_MM_Scavenger_percolate_activeJNICritical Overhead=1 Level=1 Group=percolate Template="Percolating due to active JNI critical regions"
 TraceEvent=Trc_MM_CompactPrevented Overhead=1 Level=1 Group=gclogger Template="Compact prevented: reason=%s"
 
-TraceEvent=Trc_MM_J9AllocateIndexableObject_outOfLineObjectAllocation Overhead=1 Level=1 Template="indexable object allocated out-of-line sampled: class=%p (%.*s%.*s); object size=%zu; number of elements=%zu; TLH space used/total=%zu/%zu, realHeapTop=%p"
-TraceEvent=Trc_MM_J9AllocateObject_outOfLineObjectAllocation Overhead=1 Level=1 Template="object allocated out-of-line sampled: class=%p (%.*s); object size=%zu, TLH space used/total=%zu/%zu, realHeapTop=%p"
+TraceEvent=Trc_MM_J9AllocateIndexableObject_outOfLineObjectAllocation Overhead=1 Level=1 Template="indexable object allocated out-of-line sampled: class=%p (%.*s%.*s); object size=%zu; number of elements=%zu; TLH space used/total=%zu/%zu, needDisableInlineAllocation=%u"
+TraceEvent=Trc_MM_J9AllocateObject_outOfLineObjectAllocation Overhead=1 Level=1 Template="object allocated out-of-line sampled: class=%p (%.*s); object size=%zu, TLH space used/total=%zu/%zu, needDisableInlineAllocation=%u"
 
 TraceEntry=Trc_MM_MemorySubSpaceTarok_calculateExpandSize_Entry Overhead=1 Level=1 Group=resize Template="MM_MemorySubSpaceTarok_calculateExpandSize Entry Bytes required = %zu"
 TraceExit=Trc_MM_MemorySubSpaceTarok_calculateExpandSize_Exit1 Obsolete Overhead=1 Level=1 Group=resize Template="MM_MemorySubSpaceTarok_calculateExpandSize Exit1 Desired free bytes = %zu, current free bytes = %zu, returning expand size of %zu bytes"
